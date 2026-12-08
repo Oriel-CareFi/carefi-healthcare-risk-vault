@@ -39,7 +39,7 @@
     }
   },
   "errors": [],
-  "generated_at": "2026-12-08T01:59:09.088961+00:00",
+  "generated_at": "2026-12-08T23:32:01.205034+00:00",
   "medusdi": {
     "note": "MEDUSDi spot requires an explicit token/pool address; Medical CPI is the live fair-value reference input only.",
     "reference_series": "CUUR0000SAM",
@@ -47,7 +47,7 @@
     "spot_status": "not_connected"
   },
   "oriel_event_marks": {
-    "generated_at": "2026-12-08T01:59:10.836561+00:00",
+    "generated_at": "2026-12-08T23:32:03.385139+00:00",
     "live_mark_count": 4,
     "mark_count": 6,
     "methodology_version": "OER-HC-1.0.0",
