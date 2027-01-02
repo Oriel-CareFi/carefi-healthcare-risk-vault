@@ -1,6 +1,6 @@
 {
   "dataset_id": "vutn-jzwm",
-  "last_ingested_at": "2027-01-01T19:51:23.101116+00:00",
+  "last_ingested_at": "2027-01-02T18:23:20.612765+00:00",
   "methodology": "first seen by scheduled ingestion; revisions ignored",
   "record_count": 8779,
   "records": {

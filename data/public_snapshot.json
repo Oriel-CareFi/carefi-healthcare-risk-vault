@@ -23,7 +23,7 @@
     "dataset_id": "vutn-jzwm",
     "latest_period": "2026-12-26",
     "ledger_records": 8779,
-    "new_first_prints": 49,
+    "new_first_prints": 0,
     "rows_fetched": 8788,
     "sample_keys": [
       "geography",
@@ -39,7 +39,7 @@
     }
   },
   "errors": [],
-  "generated_at": "2027-01-01T19:51:23.101116+00:00",
+  "generated_at": "2027-01-02T18:23:20.612765+00:00",
   "medusdi": {
     "note": "MEDUSDi spot requires an explicit token/pool address; Medical CPI is the live fair-value reference input only.",
     "reference_series": "CUUR0000SAM",
@@ -47,7 +47,7 @@
     "spot_status": "not_connected"
   },
   "oriel_event_marks": {
-    "generated_at": "2027-01-01T19:51:24.329373+00:00",
+    "generated_at": "2027-01-02T18:23:22.832448+00:00",
     "live_mark_count": 4,
     "mark_count": 6,
     "methodology_version": "OER-HC-1.0.0",
